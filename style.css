@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bg {
+  background-color: #12121C;
+}
+
+.box {
+  display: flex;
+  justify-content: space-between;
+}
+.box p {
+  font-size: 14px;
+  color: #88888D;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 48px;
+  color: #fff;
+}
+
+.text2 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #fff;
+}/*# sourceMappingURL=style.css.map */
